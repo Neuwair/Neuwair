@@ -5,8 +5,8 @@
 <div align="center">
 
   <p>
-    <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=Neuwair&show_icons=true&theme=transparent&title_color=FF8C00&icon_color=FF8C00&text_color=FFFFFF&bg_color=0D1117&border_color=FF8C00&hide_border=false&rank_icon=github" />
-    <img width="49%" height="195" src="https://streak-stats.demolab.com?user=Neuwair&theme=dark&background=0D1117&border=FF8C00&stroke=FF8C00&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" />
+    <img width="49%" height="200" src="https://github-readme-stats.vercel.app/api?username=Neuwair&show_icons=true&theme=transparent&title_color=FF8C00&icon_color=FF8C00&text_color=FFFFFF&bg_color=0D1117&border_color=FF8C00&hide_border=false&rank_icon=github" />
+    <img width="49%" height="200" src="https://streak-stats.demolab.com?user=Neuwair&theme=dark&background=0D1117&border=FF8C00&stroke=FF8C00&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" />
   </p>
 
   <p>
